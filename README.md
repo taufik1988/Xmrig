@@ -1,0 +1,2 @@
+# Xmrig
+Mining xmrig
